@@ -3,24 +3,91 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Elliot | Portfolio</title>
+  <title>Elliot | Personal Digital Archive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+  <script src="data/archive-data.js" defer></script>
   <script src="script.js" defer></script>
 </head>
-<body>
-  <main class="hero">
-    <div class="badge">
-      <span class="dot" aria-hidden="true"></span>
-      <span>PORTFOLIO // HOME</span>
+<body data-page="home">
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>ELLIOT // ARCHIVE</span>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">MENU</button>
+      <nav aria-label="Primary">
+        <ul id="nav-links" class="nav-links">
+          <li><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav-link" href="interests.html">Art &amp; Interests</a></li>
+          <li><a class="nav-link" href="skills.html">Knowledge &amp; Skills</a></li>
+          <li><a class="nav-link" href="projects.html">Projects &amp; Creations</a></li>
+          <li><a class="nav-link" href="journal.html">Journal</a></li>
+        </ul>
+      </nav>
     </div>
+  </header>
 
-    <h1 class="title">Hello, I'm Elliot.</h1>
-    <p class="subtitle">Aspiring Software Developer.</p>
+  <main class="main-content">
+    <div class="container">
+      <section class="hero">
+        <div class="badge">
+          <span class="dot" aria-hidden="true"></span>
+          <span>ARCHIVE // INDEX 01</span>
+        </div>
 
-    <div class="actions">
-      <button id="greet-btn" class="btn" type="button">Say Hello</button>
-      <p id="status-msg" class="status-msg" aria-live="polite"></p>
+        <h1 class="title">Hello, I'm Elliot.</h1>
+        <p class="subtitle">Aspiring Software Developer.</p>
+        <p class="positioning">
+          A Personal Archive of Interests, Skills &amp; Creations — collecting films, animation, music,
+          ideas, foundational studies, and early software experiments in one quiet space.
+        </p>
+
+        <div class="actions">
+          <button id="greet-btn" class="btn" type="button">Say Hello</button>
+          <a class="btn btn-ghost" href="interests.html">Explore Archive</a>
+          <p id="status-msg" class="status-msg" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <section class="section-block" aria-labelledby="curated-interests-heading">
+        <div class="section-head">
+          <h2 id="curated-interests-heading" class="section-title">01 / Curated Interests</h2>
+          <a class="section-more" href="interests.html">View All &rarr;</a>
+        </div>
+        <div id="home-interests-grid" class="grid-3"></div>
+      </section>
+
+      <section class="section-block" aria-labelledby="curated-projects-heading">
+        <div class="section-head">
+          <h2 id="curated-projects-heading" class="section-title">02 / Selected Creations</h2>
+          <a class="section-more" href="projects.html">All Projects &rarr;</a>
+        </div>
+        <div id="home-projects-grid" class="grid-2"></div>
+      </section>
+
+      <section class="section-block" aria-labelledby="latest-journal-heading">
+        <div class="section-head">
+          <h2 id="latest-journal-heading" class="section-title">03 / Latest Journal</h2>
+          <a class="section-more" href="journal.html">Read Notes &rarr;</a>
+        </div>
+        <div id="home-journal-list" class="journal-list"></div>
+      </section>
     </div>
   </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>ELLIOT ZHANG · PERSONAL DIGITAL ARCHIVE</span>
+      <div class="footer-links">
+        <a href="skills.html">Skills</a>
+        <a href="journal.html">Journal</a>
+        <a href="https://github.com/haozhanghaozhang3-wq/Elliot-Zhang" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

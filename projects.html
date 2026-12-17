@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects &amp; Creations | Elliot's Archive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="data/archive-data.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body data-page="projects">
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>ELLIOT // ARCHIVE</span>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">MENU</button>
+      <nav aria-label="Primary">
+        <ul id="nav-links" class="nav-links">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="interests.html">Art &amp; Interests</a></li>
+          <li><a class="nav-link" href="skills.html">Knowledge &amp; Skills</a></li>
+          <li><a class="nav-link" href="projects.html" aria-current="page">Projects &amp; Creations</a></li>
+          <li><a class="nav-link" href="journal.html">Journal</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container">
+      <header class="page-header">
+        <div class="eyebrow">WORKS // 03</div>
+        <h1 class="page-title">Projects &amp; Creations</h1>
+        <p class="page-lead">
+          Websites, software tools, automation ideas, and technical experiments built while learning
+          and exploring how things work.
+        </p>
+      </header>
+
+      <div class="filter-bar" role="group" aria-label="Filter projects by category">
+        <button class="filter-btn is-active" type="button" data-filter="all">All</button>
+        <button class="filter-btn" type="button" data-filter="web">Web</button>
+        <button class="filter-btn" type="button" data-filter="software">Software</button>
+        <button class="filter-btn" type="button" data-filter="automation">Automation</button>
+        <button class="filter-btn" type="button" data-filter="experiments">Experiments</button>
+      </div>
+
+      <div id="projects-grid" class="grid-2"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>ELLIOT ZHANG · PERSONAL DIGITAL ARCHIVE</span>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="skills.html">Skills</a>
+        <a href="https://github.com/haozhanghaozhang3-wq/Elliot-Zhang" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
